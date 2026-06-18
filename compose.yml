@@ -1,0 +1,10 @@
+services:
+  test:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes: 
+      - ./:/home/app
+    image: mkozhukh.dev/guno:test
+    ports:
+      - 8080:8080
